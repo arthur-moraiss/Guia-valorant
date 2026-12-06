@@ -2,7 +2,7 @@
 
 ---
 
-# Valorant - Site em HTML
+# Valorant - Site em HTML para Projeto de Front-End UNIFACISA
 
 Site simples sobre coisas básicas do **Valorant**, jogo da RIOT GAMES, feito como trabalho de HTML. O projeto tem três páginas ligadas entre si por links (`<a>`), com informações sobre mapas, personagens e skins de armas.
 
@@ -51,7 +51,7 @@ Valorant/
 
 1. Baixe ou clone o repositório:
    ```bash
-   git clone https://github.com/arthur-moraiss/NOME-DO-REPO.git
+   git clone https://github.com/arthur-moraiss/Guia-valorant.git
    ```
 2. Abra a pasta do projeto e entre em `Valorant/html/`.
 3. Dê dois cliques em qualquer arquivo `.html` para abrir no navegador, ou use a extensão **Live Server** no VS Code.
