@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    background-color: #0f1923;
+    color: #ece8e1;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #1f2933;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #ff4655;
+    font-size: 36px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: #ece8e1;
+    text-decoration: none;
+    padding: 8px;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #ff4655;
+    border-bottom: 2px solid #ff4655;
+}
+
+h2 {
+    color: #ff4655;
+    margin-top: 40px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #ff4655;
+}
+
+tr:hover {
+    background-color: #1f2933;
+}
+
+input {
+    padding: 8px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #ff4655;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 250px;
+    background-color: #1f2933;
+    padding: 15px;
+}
+
+.card h3 {
+    color: #ff4655;
+    margin-top: 0;
+}
+
+footer {
+    margin-top: 40px;
+    background-color: #1f2933;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}

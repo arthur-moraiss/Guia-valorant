@@ -5,49 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skins - Valorant</title>
     <link rel="icon" type="image/png" href="img/favicon.png">
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        nav ul {
-            display: flex;
-            gap: 20px;
-            padding: 0;
-            list-style: none;
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 100%;
-        }
-
-        th, td {
-            border: 1px solid #ccc;
-            padding: 8px;
-            text-align: left;
-        }
-
-        footer {
-            margin-top: 40px;
-            border-top: 1px solid #ccc;
-            padding-top: 10px;
-            font-size: 14px;
-        }
-    </style>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/skins.css">
 </head>
 <body>
     <header>
         <h1>Armas mais utilizadas</h1>
         <p>Bem-vindo à página de armas do Valorant!</p>
-
         <nav>
             <ul>
-                <li><a href="skins.html">Armas</a></li>
+                <li><a href="skins.html" class="ativo">Armas</a></li>
                 <li><a href="Personagensmeta.html">Personagens meta</a></li>
                 <li><a href="mapas.html">Mapas</a></li>
                 <li><a href="https://valorant.fandom.com/wiki/Weapon_Skins" target="_blank">Skins totais</a></li>
@@ -55,82 +22,92 @@
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>Lista de armas que mais vale comprar skins</h2>
-            <ol>
-                <li>Vandal</li>
-                <li>Phantom</li>
-                <li>Operator</li>
-                <li>Guardian</li>
-                <li>Marshal</li>
-            </ol>
-        </section>
+    <div class="container">
+        <main>
+            <section>
+                <h2>Lista de armas que mais vale comprar skins</h2>
+                <ol>
+                    <li>Vandal</li>
+                    <li>Phantom</li>
+                    <li>Operator</li>
+                    <li>Guardian</li>
+                    <li>Marshal</li>
+                </ol>
+            </section>
 
-        <section>
-            <h2>Tipos de arma</h2>
-            <dl>
-                <dt>Rifles</dt>
-                <dd>Armas de longo alcance e uso geral, como Vandal, Phantom e Guardian.</dd>
+            <section>
+                <h2>Tipos de arma</h2>
+                <dl>
+                    <dt>Rifles</dt>
+                    <dd>Armas de longo alcance e uso geral, como Vandal, Phantom e Guardian.</dd>
+                    <dt>Snipers</dt>
+                    <dd>Armas de alto dano a longa distância, como Operator e Marshal.</dd>
+                </dl>
+            </section>
 
-                <dt>Snipers</dt>
-                <dd>Armas de alto dano a longa distância, como Operator e Marshal.</dd>
-            </dl>
-        </section>
+            <section>
+                <h2>Destaques</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Vandal</h3>
+                        <p>Rifle</p>
+                        <p>2.900 créditos</p>
+                    </article>
+                    <article class="card">
+                        <h3>Phantom</h3>
+                        <p>Rifle</p>
+                        <p>2.900 créditos</p>
+                    </article>
+                    <article class="card">
+                        <h3>Operator</h3>
+                        <p>Sniper</p>
+                        <p>4.700 créditos</p>
+                    </article>
+                    <article class="card">
+                        <h3>Guardian</h3>
+                        <p>Rifle</p>
+                        <p>2.250 créditos</p>
+                    </article>
+                    <article class="card">
+                        <h3>Marshal</h3>
+                        <p>Sniper</p>
+                        <p>950 créditos</p>
+                    </article>
+                </div>
+            </section>
 
-        <section>
-            <h2>Comparativo das armas</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Posição</th>
-                        <th>Arma</th>
-                        <th>Tipo</th>
-                        <th>Preço</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Vandal</td>
-                        <td>Rifle</td>
-                        <td>2.900 créditos</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Phantom</td>
-                        <td>Rifle</td>
-                        <td>2.900 créditos</td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>Operator</td>
-                        <td>Sniper</td>
-                        <td>4.700 créditos</td>
-                    </tr>
-                    <tr>
-                        <td>4</td>
-                        <td>Guardian</td>
-                        <td>Rifle</td>
-                        <td>2.250 créditos</td>
-                    </tr>
-                    <tr>
-                        <td>5</td>
-                        <td>Marshal</td>
-                        <td>Sniper</td>
-                        <td>950 créditos</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+            <section>
+                <h2>Comparativo das armas</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Posição</th>
+                            <th>Arma</th>
+                            <th>Tipo</th>
+                            <th>Preço</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Vandal</td><td>Rifle</td><td>2.900 créditos</td></tr>
+                        <tr><td>2</td><td>Phantom</td><td>Rifle</td><td>2.900 créditos</td></tr>
+                        <tr><td>3</td><td>Operator</td><td>Sniper</td><td>4.700 créditos</td></tr>
+                        <tr><td>4</td><td>Guardian</td><td>Rifle</td><td>2.250 créditos</td></tr>
+                        <tr><td>5</td><td>Marshal</td><td>Sniper</td><td>950 créditos</td></tr>
+                    </tbody>
+                </table>
+            </section>
 
-        <section>
-            <h2>Buscar arma</h2>
-            <label for="arma">Nome da arma:</label>
-            <input type="text" id="arma" placeholder="Digite o nome da arma">
-            <button type="button">Buscar</button>
-        </section>
-    </main>
+            <section>
+                <h2>Buscar arma</h2>
+                <label for="arma">Nome da arma:</label>
+                <input type="text" id="arma" placeholder="Digite o nome da arma">
+                <button type="button">Buscar</button>
+            </section>
+        </main>
+    </div>
 
+    <footer>
+        <p>Feito por Arthur Morais</p>
+    </footer>
 </body>
 </html>
